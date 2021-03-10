@@ -11,3 +11,5 @@
   - Google Analytics
     - [[ Measurement Protocol | Google-Analytics---Measurement-Protocol ]]
     - [[ Data Import | Google-Analytics---Data-Import ]]
+  - Campaign Manager
+    - [[ Offline Conversions | Campaign-Manager-Offline-Conversions ]]
