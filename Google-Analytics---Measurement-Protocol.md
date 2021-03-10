@@ -13,7 +13,7 @@ Sends hits to a GA Property through Measurement Protocol.
 
 | Column name | Type | Description | Requirement |
 | :---: | :---: | :---: | :---: |
-| uuid |STRING | Unique event identifier used by megalista to deduplicate events before sending | **required** |
+| uuid |STRING | Unique event identifier defined by the user used by megalista to deduplicate events before sending | **required** |
 |client_id|STRING| | **required**|
 |event_category|STRING| |**required**|
 |event_action|STRING| |**required**|
