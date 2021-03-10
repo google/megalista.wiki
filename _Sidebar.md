@@ -7,3 +7,4 @@
     - [[ Customer Match - User Id | Google-Ads-Customer-Match---User-Id ]]
   - Google Analytics
     - [[ Measurement Protocol | Google-Analytics---Measurement-Protocol ]]
+    - [[ Data Import | Google-Analytics---Data-Import ]]
