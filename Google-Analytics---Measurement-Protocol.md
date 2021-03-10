@@ -1,0 +1,33 @@
+# Description
+
+Sends hits to a GA Property through Measurement Protocol.
+
+### Selector
+**GA_MEASUREMENT_PROTOCOL**
+
+# Requirements
+
+- Google Analytics account id configured in the "Intro" tab.
+
+# Expected Schema
+
+| Column name | Type | Description | Requirement |
+| :---: | :---: | :---: | :---: |
+| uuid |STRING | Unique event identifier used by megalista to deduplicate events before sending | **required** |
+|client_id|STRING| | **required**|
+|event_category|STRING| |**required**|
+|event_action|STRING| |**required**|
+|event_label|STRING| |optional|
+|event_value|INTEGER| |optional|
+|cd1, cd2, cdn...|STRING|Any column starting with "cd" with be sent as a custom dimension. The column represents the CD number.|optional|
+
+
+# Metadata
+
+- Metadata 1: GA Property Id
+- Metadata 2: "1" if the hit should be non-interactive, "0" otherwise
+
+
+# Additional information
+
+At every request successfully sent, Megalista stores its uuid on a temporary table for 15 days. At every new execution, it consults stored uuids and, in case request has already being sent, it  prevents it to be sent again. As a result, source table should not maintain events for more than 15 days.
