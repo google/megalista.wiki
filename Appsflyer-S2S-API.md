@@ -1,6 +1,6 @@
 # Description
 
-Send server to server events to AppsFlyer
+Send server to server events to AppsFlyer. (Selector: **APPSFLYER_S2S_EVENTS**)
 
 # Requirements
 - Appsflyer dev token configured as a scheduler parameter (appsflyer_dev_key: XXXXXX)
