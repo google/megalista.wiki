@@ -30,7 +30,7 @@ Send server to server events to AppsFlyer.
 1* - Details on [Appsflyer S2S documentation](https://support.appsflyer.com/hc/pt/articles/207034486-Server-to-server-events-API-for-mobile-S2S-mobile-)
 
 # Metadata
-Metadata 1: app_id (i.e. com.mycompany.myapp)
+- Metadata 1: app_id (i.e. com.mycompany.myapp)
 
 # Additional Information
 At every request successfully sent, Megalista stores its uuid on a temporary table for 15 days. At every new execution, it consults stored uuids and, in case request has already being sent, it  prevents it to be sent again. As a result, source table should not maintain events for more than 7 days.
