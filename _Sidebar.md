@@ -5,6 +5,8 @@
     - [[ Customer Match - Contact Info | Google-Ads-Customer-Match---Contact-Info ]]
     - [[ Customer Match - Device Id | Google-Ads-Customer-Match---Device-Id ]]
     - [[ Customer Match - User Id | Google-Ads-Customer-Match---User-Id ]]
+  - Google Ads Conversions
+    - [[ Store Sales Direct | Google-Ads-Store-Sales-Direct ]]
   - Google Analytics
     - [[ Measurement Protocol | Google-Analytics---Measurement-Protocol ]]
     - [[ Data Import | Google-Analytics---Data-Import ]]
