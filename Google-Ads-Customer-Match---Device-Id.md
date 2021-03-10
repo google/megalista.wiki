@@ -1,0 +1,28 @@
+# Description
+
+Creates (if needed) and send mobile device ids to a Google Ads customer match audience.
+
+### Selector
+**ADS_CUSTOMER_MATCH_MOBILE_DEVICE_ID_UPLOAD**
+
+# Requirements
+
+- Google Ads API token configured as a scheduler parameter (developer_token: XXXXXX)
+- Google Ads API Enabled in Google Cloud.
+
+# Expected Schema
+
+| Column name | Type | Description | Requirement |
+| :---: | :---: | :---: | :---: |
+|  mobile_device_id | STRING | Mobile device Id identifier (android AdId or IOS IDFA) | **required** |
+
+# Metadata
+
+- Metadata 1: audience list name (if it does not exist, it will be automatically created)
+- Metadata 2: ADD or REMOVE , if ADD, it will append device ids to the audience, if REMOVE, it will exclude them from the audience
+- Metadata 3: Can be left empty
+- Metadata 4: app_id (i.e. com.mycompany.myapp). If empty, it will use the default app id defined on "Intro" tab
+
+# Additional information
+
+Don't forget to properly configure your app_id or the audience won't be able to find your users.
