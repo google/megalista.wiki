@@ -14,7 +14,7 @@ Sends [Events](https://developers.google.com/analytics/devguides/collection/prot
 ## App Event
 | Column name | Type | Description | Requirement |
 | :---: | :---: | :---: | :---: |
-| uuid |STRING | Unique event identifier defined by the user used by Megalista to deduplicate events before sending | **required** |
+| uuid |STRING | Unique event identifier defined by the user, used by Megalista to deduplicate events before sending | **required** |
 |app_instance_id|STRING| A unique identifier for a Firebase app instance. | **required**| 
 |name|STRING| The name of the event. | **required**| 
 |parameter_1, parameter_2, ..., parameter_n |STRING| Any other column will be sent as an event parameter.|optional|
@@ -22,7 +22,7 @@ Sends [Events](https://developers.google.com/analytics/devguides/collection/prot
 ## Web Event
 | Column name | Type | Description | Requirement |
 | :---: | :---: | :---: | :---: |
-| uuid |STRING | Unique event identifier defined by the user used by Megalista to deduplicate events before sending | **required** |
+| uuid |STRING | Unique event identifier defined by the user, used by Megalista to deduplicate events before sending | **required** |
 |client_id|STRING| A unique identifier for a client. | **required**| 
 |name|STRING| The name of the event. | **required**| 
 |parameter_1, parameter_2, ..., parameter_n |STRING| Any other column will be sent as an event parameter.|optional|
@@ -31,7 +31,7 @@ Sends [Events](https://developers.google.com/analytics/devguides/collection/prot
 <pre><b>Note</b>: The user property will be sent along a dummy event named <b>user_property_addition_event</b></pre>
 | Column name | Type | Description | Requirement |
 | :---: | :---: | :---: | :---: |
-| uuid |STRING | Unique event identifier defined by the user used by Megalista to deduplicate events before sending | **required** |
+| uuid |STRING | Unique event identifier defined by the user, used by Megalista to deduplicate events before sending | **required** |
 |app_instance_id|STRING| A unique identifier for a Firebase app instance. | **required**| 
 |user_property_1, user_property_2, ..., user_property_n |STRING| Any other column will represent an user property to be set. The name of the column will be used as the name of the user property and the value of the row will be used as the value of the user property.| **required** |
 
@@ -39,7 +39,7 @@ Sends [Events](https://developers.google.com/analytics/devguides/collection/prot
 <pre><b>Note</b>: The user property will be sent along a dummy event named <b>user_property_addition_event</b></pre>
 | Column name | Type | Description | Requirement |
 | :---: | :---: | :---: | :---: |
-| uuid |STRING | Unique event identifier defined by the user used by Megalista to deduplicate events before sending | **required** |
+| uuid |STRING | Unique event identifier defined by the user, used by Megalista to deduplicate events before sending | **required** |
 |client_id|STRING| A unique identifier for a client. | **required**| 
 |user_property_1, user_property_2, ..., user_property_n |STRING| Any other column will represent an user property to be set. The name of the column will be used as the name of the user property and the value of the row will be used as the value of the user property.| **required** |
 
