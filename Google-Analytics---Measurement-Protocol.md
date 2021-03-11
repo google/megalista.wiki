@@ -14,13 +14,16 @@ Sends hits to a GA Property through Measurement Protocol.
 | Column name | Type | Description | Requirement |
 | :---: | :---: | :---: | :---: |
 | uuid |STRING | Unique event identifier defined by the user used by megalista to deduplicate events before sending | **required** |
-|client_id|STRING| | **required**|
+|client_id|STRING| | optional*|
+|user_id|STRING| | optional*|
 |event_category|STRING| |**required**|
 |event_action|STRING| |**required**|
 |event_label|STRING| |optional|
 |event_value|INTEGER| |optional|
-|cd1, cd2, cdn...|STRING|Any column starting with "cd" with be sent as a custom dimension. The column represents the CD number.|optional|
+|cd1, cd2, cd[n]...|STRING|Any column starting with "cd" with be sent as a custom dimension. The column represents the CD number.|optional|
+|cm1, cm2, cm[n]...|STRING|Any column starting with "cm" with be sent as a custom metric. The column represents the CM number.|optional|
 
+*One of **client_id** or **user_id** needs to be sent.
 
 # Metadata
 
