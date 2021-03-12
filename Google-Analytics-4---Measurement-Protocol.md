@@ -17,6 +17,7 @@ Sends [Events](https://developers.google.com/analytics/devguides/collection/prot
 | uuid |STRING | Unique event identifier defined by the user, used by Megalista to deduplicate events before sending | **required** |
 |app_instance_id|STRING| A unique identifier for a Firebase app instance. | **required**| 
 |name|STRING| The name of the event. | **required**| 
+|user_id|STRING| A unique identifier for a user. See [User-ID for cross-platform analysis](https://support.google.com/analytics/answer/9213390) for more information on this identifier. |optional| 
 |parameter_1, parameter_2, ..., parameter_n |STRING| Any other column will be sent as an event parameter.|optional|
 
 ## Web Event
@@ -25,6 +26,7 @@ Sends [Events](https://developers.google.com/analytics/devguides/collection/prot
 | uuid |STRING | Unique event identifier defined by the user, used by Megalista to deduplicate events before sending | **required** |
 |client_id|STRING| A unique identifier for a client. | **required**| 
 |name|STRING| The name of the event. | **required**| 
+|user_id|STRING| A unique identifier for a user. See [User-ID for cross-platform analysis](https://support.google.com/analytics/answer/9213390) for more information on this identifier. |optional| 
 |parameter_1, parameter_2, ..., parameter_n |STRING| Any other column will be sent as an event parameter.|optional|
 
 ## App User Property
@@ -33,6 +35,7 @@ Sends [Events](https://developers.google.com/analytics/devguides/collection/prot
 | :---: | :---: | :---: | :---: |
 | uuid |STRING | Unique event identifier defined by the user, used by Megalista to deduplicate events before sending | **required** |
 |app_instance_id|STRING| A unique identifier for a Firebase app instance. | **required**| 
+|user_id|STRING| A unique identifier for a user. See [User-ID for cross-platform analysis](https://support.google.com/analytics/answer/9213390) for more information on this identifier. |optional| 
 |user_property_1, user_property_2, ..., user_property_n |STRING| Any other column will represent an user property to be set. The name of the column will be used as the name of the user property and the value of the row will be used as the value of the user property.| **required** |
 
 ## Web User Property
@@ -41,6 +44,7 @@ Sends [Events](https://developers.google.com/analytics/devguides/collection/prot
 | :---: | :---: | :---: | :---: |
 | uuid |STRING | Unique event identifier defined by the user, used by Megalista to deduplicate events before sending | **required** |
 |client_id|STRING| A unique identifier for a client. | **required**| 
+|user_id|STRING| A unique identifier for a user. See [User-ID for cross-platform analysis](https://support.google.com/analytics/answer/9213390) for more information on this identifier. |optional| 
 |user_property_1, user_property_2, ..., user_property_n |STRING| Any other column will represent an user property to be set. The name of the column will be used as the name of the user property and the value of the row will be used as the value of the user property.| **required** |
 
 # Metadata
