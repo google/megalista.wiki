@@ -1,5 +1,6 @@
 - [[ Home | Home ]]
 - [[ Runtime Parameters | Runtime-parameters ]]
+- [[ Update instructions | Update-instructions ]]
 - Schemas
   - [[ Appsflyer S2S API | Appsflyer-S2S-API ]] 
   - Google Ads Audiences
