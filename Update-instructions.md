@@ -1,6 +1,6 @@
 # All version updates:
 
-Please remember to reinstall requirements in [requirements.txt](https://github.com/google/megalista/blob/main/megalist_dataflow/requirements.txt) using pip, as the version can have changed.
+Please remember to reinstall requirements in [requirements.txt](https://github.com/google/megalista/blob/main/megalist_dataflow/requirements.txt) using pip, as the versions of the dependencies can have changed.
 
 # From v3.0 to v4.0:
 
