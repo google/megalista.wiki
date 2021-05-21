@@ -1,3 +1,7 @@
+# All version updates:
+
+Please remember to reinstall requirements in [requirements.txt](https://github.com/google/megalista/blob/main/megalist_dataflow/requirements.txt) using pip, as the version can have changed.
+
 # From v3.0 to v4.0:
 
 The main change in this version is the migration from the deprecated Adwords API to the new Google Ads API. Your existing developer tokens should work normally. 
