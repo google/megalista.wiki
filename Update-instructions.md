@@ -22,5 +22,6 @@ If updating to the latest revision, also be sure to check the [JsonConfiguration
 # Migrating from other sources:
 
 If your code wasn't sourced from GitHub, please swap to this repo using:
+
 `git remote set-url origin https://github.com/google/megalista.git`
 
