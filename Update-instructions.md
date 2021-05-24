@@ -19,4 +19,8 @@ The main code change in v2.0 from previous versions is the usage of the configur
 
 If updating to the latest revision, also be sure to check the [JsonConfigurationSource](https://github.com/google/megalista/blob/main/megalist_dataflow/sources/json_execution_source.py) if you rather use it than the spreadsheet configuration.
 
+# Migrating from other sources:
+
+If your code wasn't sourced from GitHub, please swap to this repo using:
+`git remote set-url origin https://github.com/google/megalista.git`
 
