@@ -15,19 +15,24 @@ Uploads Campaign Manager offline conversions to Campaign Manager floodlights (co
 # Expected Schema
 
 | Column name | Type | Description | Requirement |
-| :---: | :---: | :---: | :---: |
+| :--- | :---: | :--- | :---: |
 | uuid | STRING | Unique event identifier used by megalista to deduplicate events before sending | **required**|
-| gclid |STRING | Click id | **optional** |
-| mobileDeviceId | STRING | Advertising ID | **optional** |
-| encryptedUserId | STRING | Extracted from CM reports | **optional** |
-| matchId | STRING | Sent to floodlight tag | **optional** |
+| gclid |STRING | Click id | optional* |
+| mobileDeviceId | STRING | Mobile Advertising ID | optional* |
+| encryptedUserId | STRING | Extracted from CM reports | optional* |
+| matchId | STRING | Sent to floodlight tag | optional* |
+| value | INT64 | Total value of the conversion | optional |
+| quantity | INT64 | Number of conversions _(Default: 1)_ | optional |
+| customVariables | STRING | Array of u-variable values | optional |
+| customVariables.type | [Enum](https://developers.google.com/doubleclick-advertisers/rest/v3.4/Conversion#Type) | String of u-var index, from "U1" to "U100" | optional |
+| customVariables.value | STRING | Value of u-var | optional |
 
+_\* Must have at least one of gclid, mobileDeviceId, encryptedUserId, matchId._
 # Metadata
 
 - **Floodlight Activity ID**: Can be obtained in the URL for the activity
 - **Floodlight Configuration Id**:  Can be obtained in the URL for the activity
 
 # Additional information
-- Although gclid, mobileDeviceId, encryptedUserId and matchId are optional, at least one of them is required to be present.
 - [Documentation](https://support.google.com/searchads/answer/7384231?hl=en) for offline conversions in Campaign Manager.
 - At every request successfully sent, Megalista stores its uuid on a temporary table for 15 days. At every new execution, it consults stored uuids and, in case request has already being sent, it  prevents it to be sent again. As a result, source table should not maintain events for more than 15 days.
