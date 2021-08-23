@@ -23,7 +23,7 @@ Uploads Campaign Manager offline conversions to Campaign Manager floodlights (co
 | matchId | STRING | Sent to floodlight tag | optional* |
 | value | INT64 | Total value of the conversion | optional |
 | quantity | INT64 | Number of conversions _(Default: 1)_ | optional |
-| customVariables | STRING | Array of u-variable values | optional |
+| customVariables | STRING | Array of u-variable values (stored as `Struct`s) | optional |
 | customVariables.type | [Enum](https://developers.google.com/doubleclick-advertisers/rest/v3.4/Conversion#Type) | String of u-var index, from "U1" to "U100" | optional |
 | customVariables.value | STRING | Value of u-var | optional |
 
@@ -36,3 +36,22 @@ _\* Must have at least one of gclid, mobileDeviceId, encryptedUserId, matchId._
 # Additional information
 - [Documentation](https://support.google.com/searchads/answer/7384231?hl=en) for offline conversions in Campaign Manager.
 - At every request successfully sent, Megalista stores its uuid on a temporary table for 15 days. At every new execution, it consults stored uuids and, in case request has already being sent, it  prevents it to be sent again. As a result, source table should not maintain events for more than 15 days.
+
+# Example BQ data for testing
+```SELECT *
+FROM UNNEST(
+    ARRAY<STRUCT<
+    uuid STRING,
+    matchId STRING,
+    value INT64,
+    quantity INT64,
+    customVariables ARRAY<STRUCT<type STRING, value STRING, kind STRING>>>>[
+        (generate_uuid(), 'abc', 10, 2, [
+            ('U1', '123', 'dfareporting#customFloodlightVariable'),
+            ('U2', '456', 'dfareporting#customFloodlightVariable')
+        ]),
+        (generate_uuid(), 'def', 20, 4, [
+            ('U1', '987', 'dfareporting#customFloodlightVariable'),
+            ('U2', '654', 'dfareporting#customFloodlightVariable')
+        ])
+    ]) ```
