@@ -38,7 +38,8 @@ _\* Must have at least one of gclid, mobileDeviceId, encryptedUserId, matchId._
 - At every request successfully sent, Megalista stores its uuid on a temporary table for 15 days. At every new execution, it consults stored uuids and, in case request has already being sent, it  prevents it to be sent again. As a result, source table should not maintain events for more than 15 days.
 
 # Example BQ data for testing
-```SELECT *
+```
+SELECT *
 FROM UNNEST(
     ARRAY<STRUCT<
     uuid STRING,
