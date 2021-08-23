@@ -55,4 +55,5 @@ FROM UNNEST(
             ('U1', '987', 'dfareporting#customFloodlightVariable'),
             ('U2', '654', 'dfareporting#customFloodlightVariable')
         ])
-    ]) ```
+    ])
+```
