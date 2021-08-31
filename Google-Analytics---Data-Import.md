@@ -15,7 +15,7 @@ Uploads Google Analytics Data import to a GA property.
 | Column name | Type | Description | Requirement |
 | :---: | :---: | :---: | :---: |
 | dimension1 | STRING | Custom dimension (1-250) which will be used as match key for the upload | **required** |
-| dimension2 | STRING | Custom dimensions to be uploaded | optional |
+| dimension2 | STRING | Custom dimensions to be uploaded | **required** |
 | dimension... | STRING | | optional | 
 
 # Metadata
