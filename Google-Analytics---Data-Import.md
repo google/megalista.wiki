@@ -14,7 +14,6 @@ Uploads Google Analytics Data import to a GA property.
 
 | Column name | Type | Description | Requirement |
 | :---: | :---: | :---: | :---: |
-| uuid |STRING | Unique event identifier used by megalista to deduplicate events before sending | **required** |
 | dimension1 | STRING | Custom dimension (1-250) which will be used as match key for the upload | **required** |
 | dimension2 | STRING | Custom dimensions to be uploaded | optional |
 | dimension... | STRING | | optional | 
