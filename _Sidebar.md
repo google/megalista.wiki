@@ -1,6 +1,10 @@
 - [[ Home | Home ]]
 - [[ Runtime Parameters | Runtime-parameters ]]
 - [[ Update instructions | Update-instructions ]]
+- Configuration Methods
+ - [[ Google Sheets | Google-Sheets ]]
+ - [[ JSON | JSON ]]
+ - [[ Firestore | Firestore ]]
 - Schemas
   - [[ Appsflyer S2S API | Appsflyer-S2S-API ]] 
   - Google Ads Audiences
