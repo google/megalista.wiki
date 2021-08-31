@@ -21,7 +21,7 @@ python3 megalista_dataflow/main.py \
   --bq_ops_dataset %{BQ_OPS_DATASET} \
   --project ${GCP_PROJECT_ID} \
   --region us-central1 \
-  --temp_location gs://{$GCS_BUCKET}/tmp
+  --temp_location gs://{$GCS_BUCKET}/tmp```
 
 #### Manually executing pipeline using Dataflow UI
 To execute the pipeline, use the following steps:
