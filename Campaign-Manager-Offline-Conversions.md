@@ -23,7 +23,7 @@ Uploads Campaign Manager offline conversions to Campaign Manager floodlights (co
 | matchId | STRING | Sent to floodlight tag | optional* |
 | value | INT64 | Total value of the conversion | optional |
 | quantity | INT64 | Number of conversions _(Default: 1)_ | optional |
-| customVariables | STRING | Array of u-variable values (stored as `Struct`s) | optional |
+| customVariables | ARRAY | Array of u-variable values (stored as `Struct`s) | optional |
 | customVariables.type | [Enum](https://developers.google.com/doubleclick-advertisers/rest/v3.4/Conversion#Type) | String of u-var index, from "U1" to "U100" | optional |
 | customVariables.value | STRING | Value of u-var | optional |
 
