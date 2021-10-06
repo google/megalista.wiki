@@ -1,5 +1,5 @@
 To configure using Google Sheets:
- - Make a copy of the [Sheets template](https://docs.google.com/spreadsheets/d/1Mu0yj7RWw_cr3bevWCnjXyODlCbdmabWDLsBvPv2EVY?resourcekey=0-ZqbZ72FJVIa8X4YgelHUHA)
+ - Make a copy of the [Sheets template](https://docs.google.com/spreadsheets/d/1Mu0yj7RWw_cr3bevWCnjXyODlCbdmabWDLsBvPv2EVY/copy)
  - In the "Intro" sheet provide Account IDs for Google Ads, Analytics, CM360, etc.
  - Configure source/input data in the "Sources" sheet
  - Configure destinations in the "Destinations" sheet
