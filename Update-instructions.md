@@ -6,7 +6,7 @@ Please remember to reinstall requirements in [requirements.txt](https://github.c
 
 The main change in this version is the migration from the deprecated Adwords API to the new Google Ads API. Your existing developer tokens should work normally. 
 
-If you made changes to the [Google Ads Uploaders](https://github.com/google/megalista/tree/main/megalist_dataflow/uploaders/google_ads), please review the changes regarding this new version. Otherwise, just update past the tag and you'll be using the new API.
+If you made changes to the [Google Ads Uploaders](https://github.com/google/megalista/tree/main/megalista_dataflow/uploaders/google_ads), please review the changes regarding this new version. Otherwise, just update past the tag and you'll be using the new API.
 
 # From v2.0 to v3.0:
 
