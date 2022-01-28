@@ -1,6 +1,6 @@
 # All version updates:
 
-Please remember to reinstall requirements in [requirements.txt](https://github.com/google/megalista/blob/main/megalist_dataflow/requirements.txt) using pip, as the versions of the dependencies can have changed.
+Please remember to reinstall requirements in [requirements.txt](https://github.com/google/megalista/blob/main/megalista_dataflow/requirements.txt) using pip, as the versions of the dependencies can have changed.
 
 # From v3.0 to v4.0:
 
@@ -10,14 +10,14 @@ If you made changes to the [Google Ads Uploaders](https://github.com/google/mega
 
 # From v2.0 to v3.0:
 
-The main code change in v3.0 is the update to the 2.27 version of Apache Beam which has the native implementation for side inputs in BigQuery sources. This incurred in a major refactor in the [megalist_dataflow/main.py](https://github.com/google/megalista/blob/main/megalist_dataflow/main.py) as well as the introduction of the [megalist_dataflow/sources/batches_from_executions.py](https://github.com/google/megalista/blob/main/megalist_dataflow/sources/batches_from_executions.py) source. 
-If you have no customization in the main pipeline file or the [BaseBoundedSource](https://github.com/google/megalista/blob/main/megalist_dataflow/sources/base_bounded_source.py), just update past the v3.0 tag and it should present no issues.
+The main code change in v3.0 is the update to the 2.27 version of Apache Beam which has the native implementation for side inputs in BigQuery sources. This incurred in a major refactor in the [megalista_dataflow/main.py](https://github.com/google/megalista/blob/main/megalista_dataflow/main.py) as well as the introduction of the [megalista_dataflow/sources/batches_from_executions.py](https://github.com/google/megalista/blob/main/megalista_dataflow/sources/batches_from_executions.py) source. 
+If you have no customization in the main pipeline file or the [BaseBoundedSource](https://github.com/google/megalista/blob/main/megalista_dataflow/sources/base_bounded_source.py), just update past the v3.0 tag and it should present no issues.
 
 # Previous versions to v2.0:
 
-The main code change in v2.0 from previous versions is the usage of the configuration spreadsheet as the source of truth for the enabled uploaders. To update, migrate your custom executions in [megalist_dataflow/main.py](https://github.com/google/megalista/blob/main/megalist_dataflow/main.py) to spreadsheet according to instructions on README.md. 
+The main code change in v2.0 from previous versions is the usage of the configuration spreadsheet as the source of truth for the enabled uploaders. To update, migrate your custom executions in [megalista_dataflow/main.py](https://github.com/google/megalista/blob/main/megalista_dataflow/main.py) to spreadsheet according to instructions on README.md. 
 
-If updating to the latest revision, also be sure to check the [JsonConfigurationSource](https://github.com/google/megalista/blob/main/megalist_dataflow/sources/json_execution_source.py) if you rather use it than the spreadsheet configuration.
+If updating to the latest revision, also be sure to check the [JsonConfigurationSource](https://github.com/google/megalista/blob/main/megalista_dataflow/sources/json_execution_source.py) if you rather use it than the spreadsheet configuration.
 
 # Migrating from other sources:
 
