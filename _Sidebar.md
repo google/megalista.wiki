@@ -21,5 +21,7 @@
     - [[ Measurement Protocol | Google-Analytics 4---Measurement-Protocol ]]
   - Campaign Manager
     - [[ Offline Conversions | Campaign-Manager-Offline-Conversions ]]
+- Manual Deployment
+  - [[ Cloud Scheduler | Cloud-Scheduler ]]
 - Appendix
   - [[ Developing and Testing | Developing-and-Testing ]]
