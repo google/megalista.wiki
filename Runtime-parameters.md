@@ -13,20 +13,3 @@ These parameters are required in the body of the request to the Dataflow API or 
 |developer_token|--developer_token|Google Ads developer token|
 |bq_ops_dataset|--bq_ops_dataset|Auxiliary bigquery dataset name used for Megalista operations (dataset needs to exist prior to execution and be hosted in gcp_project_id project)|
 |appsflyer_dev_key|--appsflyer_dev_key|Developer key for AppsFlyer server 2 server API|
-
-# Example command for running locally
-
-```
-python3 megalista_dataflow/main.py \
-  --runner DirectRunner \
-  --developer_token _____ \
-  --setup_sheet_id _________ \
-  --refresh_token ____________ \
-  --access_token _____________ \
-  --client_id ________________ \
-  --client_secret ____________ \
-  --bq_ops_dataset _________ \
-  --project _________________ \
-  --region us-central1 \
-  --temp_location gs://__________/tmp \
-```
