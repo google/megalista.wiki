@@ -6,7 +6,9 @@ After that is done, upload the Dataflow template to GCP and try running it manua
 Lastly, configure the Cloud Scheduler to run Megalista in the frequency desired and you'll have a fully functional data integration pipeline.
 
 ### Running locally
-Only set one configuration parameter (setup_sheet_id, setup_json_url or setup_firestore_collection)
+Make sure to have Google Cloud SDK installed (https://cloud.google.com/sdk/docs/install).  
+After following the steps above, run `gcloud auth application-default login` to have your user being used to access GCP resources.
+
 ```bash
 python3 megalista_dataflow/main.py \
   --runner DirectRunner \
@@ -23,6 +25,7 @@ python3 megalista_dataflow/main.py \
   --region us-central1 \
   --temp_location gs://{$GCS_BUCKET}/tmp
 ```
+Only set one configuration parameter (`setup_sheet_id`, `setup_json_url` or `setup_firestore_collection`).
 
 #### Manually executing pipeline using Dataflow UI
 To execute the pipeline, use the following steps:
