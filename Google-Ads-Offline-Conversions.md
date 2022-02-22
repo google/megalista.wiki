@@ -17,7 +17,7 @@ Uploads gclid based offline conversions to Google Ads.
 | :---: | :---: | :---: | :---: |
 | gclid |STRING |Gclid of the conversion | **required** |
 | time | STRING | 2020-04-16T12:00:00.000 | **required** |
-| amount | STRING | Value in micros | **required** |
+| amount | STRING | Conversion value | **required** |
 
 
 # Metadata
