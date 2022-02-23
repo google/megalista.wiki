@@ -27,3 +27,7 @@ Uploads gclid based offline conversions to Google Ads.
 # Additional information
 
 [Documentation](https://support.google.com/google-ads/answer/7012522?hl=en) for setting up offline conversions tracking
+
+# Additional information (2)
+
+At every request successfully sent, Megalista stores the conversion glid/time pair on a temporary table for 15 days. At every new execution, it consults stored gclid/time(s) and, in case request has already being sent, it  prevents it to be sent again. As a result, source table should not maintain events for more than 15 days.
