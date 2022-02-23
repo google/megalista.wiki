@@ -2,6 +2,15 @@
 
 Please remember to reinstall requirements in [requirements.txt](https://github.com/google/megalista/blob/main/megalista_dataflow/requirements.txt) using pip, as the versions of the dependencies can have changed.
 
+# From v4.x to v4.3:
+
+This version introduced resend controls for Google Ads Offline Conversion.  
+If you're using this connector, you'll se a new table created in the Ops Dataset in Bigquery for each source table used in this conector.  
+This new table will have the gclid/time pairs for each Ads Offline Conversion successfully sent to the Google Ads API.  
+It's recommended that the source tables for Ads Offline Conversions be changed to have a "where clause" limiting the appearance of each line for the maximum of 15 days, since the sent data is only retained for this period (for saving storage costs).  
+A column with conversion date, for instance, would be a good candidate to be used in this clause.  
+More details in the [connector page](https://github.com/google/megalista/wiki/Google-Ads-Offline-Conversions).
+
 # From v3.0 to v4.0:
 
 The main change in this version is the migration from the deprecated Adwords API to the new Google Ads API. Your existing developer tokens should work normally. 
