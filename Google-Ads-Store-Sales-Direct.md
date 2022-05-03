@@ -29,7 +29,10 @@ Uploads store sales direct conversions to Google Ads.
 
 - **Conversion Name**: Name of the conversion created on Google Ads	
 - **External Upload ID**: Customer provided identifier for this particular conversion
-- **Should hash**: TRUE or FALSE (DEFAULT=TRUE). Define if you would like Megalista to hash the data before sending. Use false if your data is already SHA256 hashed.
+- **Should hash**: TRUE or FALSE (DEFAULT=TRUE). Define if you would like Megalista to hash the data before sending. Use false if your data 
+is already SHA256 hashed.
+- **Currency Code**: Currency code corresponding to the SSD upload (DEFAULT=BRL).
+- **Google Ads Account**: Define a Google Ads Account Customer Id to override the Account Id defined in the General Configuration on the "Intro" tab. If the Account Id defined in the General Configuration is a Mcc account, the Mcc account will still be used for authentication, however the override Account Id will be used as the Customer Id (Optional).
 
 # Additional information
 
