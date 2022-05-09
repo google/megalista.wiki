@@ -22,6 +22,8 @@ Sends hits to a GA Property through Measurement Protocol.
 |event_value|INTEGER| |optional|
 |cd1, cd2, cd[n]...|STRING|Any column starting with "cd" with be sent as a custom dimension. The column represents the CD number.|optional|
 |cm1, cm2, cm[n]...|STRING|Any column starting with "cm" with be sent as a custom metric. The column represents the CM number.|optional|
+|campaign_source|STRING| |optional|
+|campaign_medium|INTEGER| |optional|
 
 *One of **client_id** or **user_id** needs to be sent.
 
