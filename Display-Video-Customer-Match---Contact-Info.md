@@ -3,7 +3,7 @@
 Creates (if needed) and send user contact information to a Display & Video customer match audience.
 
 ### Selector
-** DV_CUSTOMER_MATCH_CONTACT_INFO_UPLOAD**
+**DV_CUSTOMER_MATCH_CONTACT_INFO_UPLOAD**
 
 # Requirements
 - Display & Video API Enabled in Google Cloud
