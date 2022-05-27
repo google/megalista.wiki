@@ -21,6 +21,7 @@ python3 megalista_dataflow/main.py \
   --client_id ${CLIENT_ID} \
   --client_secret ${CLIENT_SECRET} \
   --bq_ops_dataset %{BQ_OPS_DATASET} \
+  --bq_location %{BQ_DATASET_LOCATION} \
   --project ${GCP_PROJECT_ID} \
   --region us-central1 \
   --temp_location gs://{$GCS_BUCKET}/tmp
