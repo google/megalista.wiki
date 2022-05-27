@@ -21,6 +21,10 @@
     - [[ Measurement Protocol | Google-Analytics 4---Measurement-Protocol ]]
   - Campaign Manager
     - [[ Offline Conversions | Campaign-Manager-Offline-Conversions ]]
+  - Display & Video
+    - [[ Customer Match - Contact Info | Display-Video-Customer-Match---Contact-Info ]]
+    - [[ Customer Match - Device Id | Display-Video-Customer-Match---Device-Id ]]
+    - [[ Customer Match - User Id | Display-Video-Customer-Match---User-Id ]]
 - Manual Deployment
   - [[ Cloud Scheduler | Cloud-Scheduler ]]
 - Appendix
