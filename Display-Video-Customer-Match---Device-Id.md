@@ -8,7 +8,7 @@ Creates (if needed) and send mobile device ids to a Google Ads customer match au
 # Requirements
 
 - Display & Video API Enabled in Google Cloud.
-- An Advertiser Id
+- An advertiser created within Display & Video
 - An App Id
 
 # Expected Schema
