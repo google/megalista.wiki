@@ -12,4 +12,5 @@ These parameters are required in the body of the request to the Dataflow API or 
 |setup_sheet_id|--setup_sheet_id|Id of Google Spreadsheet that will be used as configuration engine.|
 |developer_token|--developer_token|Google Ads developer token|
 |bq_ops_dataset|--bq_ops_dataset|Auxiliary bigquery dataset name used for Megalista operations (dataset needs to exist prior to execution and be hosted in gcp_project_id project)|
+|bq_location|--bq_location|Location of bigquery's source dataset used for Megalista (default to US)|
 |appsflyer_dev_key|--appsflyer_dev_key|Developer key for AppsFlyer server 2 server API|
