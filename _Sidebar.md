@@ -24,7 +24,6 @@
   - Display & Video
     - [[ Customer Match - Contact Info | Display-Video-Customer-Match---Contact-Info ]]
     - [[ Customer Match - Device Id | Display-Video-Customer-Match---Device-Id ]]
-    - [[ Customer Match - User Id | Display-Video-Customer-Match---User-Id ]]
 - Manual Deployment
   - [[ Cloud Scheduler | Cloud-Scheduler ]]
 - Appendix
