@@ -28,6 +28,7 @@ Creates (if needed) and send user contact information to a Google Ads customer m
 - Metadata 3: TRUE or FALSE (DEFAULT=TRUE). Define if you would like megalista to hash the data before sending. Use false if your data is already SHA256 hashed or if you don't mind sending raw identifiers to Google Ads
 - Metadata 4: Can be left empty
 - Metadata 5: Google Ads Account (Optional). Define a Google Ads Account Customer Id to override the Account Id defined in the General Configuration on the "Intro" tab. If the Account Id defined in the General Configuration is a Mcc account, the Mcc account will still be used for authentication, however the override Account Id will be used as the Customer Id. 
+- Metadata 6: Membership lifespan (Optional, DEFAULT=10000 (Unlimited). Sets how long in days your customers are kept in a Customer Match segment. It's only applied when creating a new list.
 
 # Additional information
 
