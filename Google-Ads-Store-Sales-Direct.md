@@ -28,7 +28,7 @@ Uploads store sales direct conversions to Google Ads.
 # Metadata
 
 - **Conversion Name**: Name of the conversion created on Google Ads	
-- **External Upload ID**: Customer provided identifier for this particular conversion
+- **External Upload ID**: This field is deprecated, but please fill in with ANY data (non-spaces) in order to allow for retro-compatibility
 - **Should hash**: TRUE or FALSE (DEFAULT=TRUE). Define if you would like Megalista to hash the data before sending. Use false if your data 
 is already SHA256 hashed.
 - **Currency Code**: Currency code corresponding to the SSD upload (DEFAULT=BRL).
