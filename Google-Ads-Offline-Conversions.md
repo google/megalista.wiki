@@ -22,7 +22,8 @@ Uploads gclid based offline conversions to Google Ads.
 
 # Metadata
 
-- **Conversion name**: Name of the created conversion on google ads
+- Metadata 1: **Conversion name**: Name of the created conversion on google ads
+- Metadata 2: Google Ads Account (Optional). Define a Google Ads Account Customer Id to override the Account Id defined in the General Configuration on the "Intro" tab. If the Account Id defined in the General Configuration is a Mcc account, the Mcc account will still be used for authentication, however the override Account Id will be used as the Customer Id. 
 
 # Additional information
 
