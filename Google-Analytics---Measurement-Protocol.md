@@ -27,7 +27,9 @@ Sends hits to a GA Property through Measurement Protocol.
 |campaign_medium|STRING| |optional|
 
 *One of **client_id** or **user_id** needs to be sent.
+
 **Required for "event" hit type.
+
 ***Required for "transaction" and "item" hit type.
 
 # Metadata
