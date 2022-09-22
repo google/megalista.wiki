@@ -10,22 +10,21 @@
 ***
 **Spreadsheet Configuration** 
    - All data upload rules are defined in a single configuration spreadsheet. 
-   The trix is made of four tabs: Intro, Sources, Destinations,  Connector:
+   The trix contains four tabs: Intro, Sources, Destinations,  Connector:
 
-1. **Intro Tab:** Holds basic information common across upload rules
+1. **Intro Tab:** Holds basic, common information across upload rules
 
 2. **Sources tab:** 
-  Holds the bigQuery location of each data source. Important: The schema of each bigQuery source table needs to perfectly match the expected 
-  schema of the destination type it will be used with:
+  Holds the bigQuery location of each data source. **Important**: The schema of each bigQuery source table needs to perfectly match the expected schema of the destination type that will be used with:
   - **Source Name:** A friendly name for that source
   - **Dataset:** BigQuery dataset name
   - **Table:** BigQuery table name
 ![image](https://user-images.githubusercontent.com/6962758/191812503-4e394696-ea28-4671-9efc-fcfd13771cd1.png)
 
-3. **Destinations Tab:** Defines where the data should be send to, according with destination type and expected metadata information
+3. **Destinations Tab:** Defines where the data should be send to - according to the destination type and expected metadata information
  - **Destination Name:** Friendly name of each destination
- - **Type:** the type of upload, limited to supported upload destinations of the solution
- - **Metadata[1-6]:** Additional required informations expected by each destination type (details on the  documentation of corresponding destination type)
+ - **Type:** The type of upload, limited to supported upload destinations
+ - **Metadata[1-6]:** Additional required pieces of information expected by each destination type (details can be found at the corresponding destination type's wiki page)
 ![image](https://user-images.githubusercontent.com/6962758/191812938-e07caf8f-f71c-409a-a3d2-8a6b1f3096ca.png)
 
 4. **Connect Tab:** Responsible for mapping a source to a destination
