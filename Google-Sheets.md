@@ -17,9 +17,9 @@
 2. **Sources tab:** 
   Holds the bigQuery location of each data source. Important: The schema of each bigQuery source table needs to perfectly match the expected 
   schema of the destination type it will be used with:
-  Source Name: A friendly name for that source
-  Dataset: BigQuery dataset name
-  Table: BigQuery table name
+  - **Source Name:** A friendly name for that source
+  - **Dataset:** BigQuery dataset name
+  - **Table:** BigQuery table name
 ![image](https://user-images.githubusercontent.com/6962758/191812503-4e394696-ea28-4671-9efc-fcfd13771cd1.png)
 
 3. **Destinations Tab:** Defines where the data should be send to, according with destination type and expected metadata information
@@ -29,8 +29,8 @@
 ![image](https://user-images.githubusercontent.com/6962758/191812938-e07caf8f-f71c-409a-a3d2-8a6b1f3096ca.png)
 
 4. **Connect Tab:** Responsible for mapping a source to a destination
- - Enabled (Yes/No): Disabled lines are ignored at runtime
- - Source: The friendly name of a Megalista source
- - Destination: The friendly name of a Megalista destination
+ - **Enabled (Yes/No):** Disabled lines are ignored at runtime
+ - **Source:** The friendly name of a Megalista source
+ - **Destination:** The friendly name of a Megalista destination
 ![image](https://user-images.githubusercontent.com/6962758/191820347-9ba625fa-c585-404e-a3ab-15862d388ad3.png)
 
