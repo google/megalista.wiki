@@ -4,7 +4,7 @@
  - Configure Sources and Destinations, separating entries with commas
  - Connect Sources to Destinations in the "Connections" field
  - Save and upload this JSON file to a Google Cloud Storage bucket (default bucket options are fine)
- - Make note of the files's Authenticated URL in the Cloud Storage UI: `storage.cloud.google.com/`**mybucketname/myconfig.json**
+ - Make note of the files's gsutil URI in the Cloud Storage UI: `gs://`**mybucketname/myconfig.json**
 
 As an alternative, you may:
  - Configure using the [Google Sheets approach](https://github.com/google/megalista/wiki/Google-Sheets)
