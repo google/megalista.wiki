@@ -14,4 +14,4 @@ As an alternative, you may:
  - Remove the double quotes that exist in the beginning and the end of the text
  - Replace two double quotes (`""`) by one double quote (`"`) on the whole text
  - Save and upload this JSON file to a Google Cloud Storage bucket (default bucket options are fine)
- - Make note of the files's Authenticated URL in the Cloud Storage UI: `storage.cloud.google.com/`**mybucketname/myconfig.json**
+ - Make note of the files's gsutil URI in the Cloud Storage UI: `gs://`**mybucketname/myconfig.json**
