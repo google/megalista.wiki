@@ -7,7 +7,7 @@ Uploads Campaign Manager offline conversions to Campaign Manager floodlights (co
 
 # Requirements
 
-- Campaign Manager ID configured in intro
+- Profile ID configured in intro
 - Floodlight configuration created in CM
 - Floodlight activity created in CM
 - Campaign Manager API enabled in Google Cloud
