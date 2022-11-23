@@ -29,7 +29,7 @@ Uploads Campaign Manager offline conversions to Campaign Manager floodlights (co
 | customVariables[].type | [Enum](https://developers.google.com/doubleclick-advertisers/rest/v3.4/Conversion#Type) | String of u-var index, from "U1" to "U100" | optional |
 | customVariables[].value | STRING | Value of u-var | optional |
 
-_\* Must have at least one of gclid, mobileDeviceId, encryptedUserId, matchId._
+_\* Must have at least one of gclid, dclid, mobileDeviceId, encryptedUserId, matchId._
 # Metadata
 
 - **Floodlight Activity ID**: Can be obtained in the URL for the activity
