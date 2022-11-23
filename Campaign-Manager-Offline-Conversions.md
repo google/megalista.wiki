@@ -18,6 +18,7 @@ Uploads Campaign Manager offline conversions to Campaign Manager floodlights (co
 | :--- | :---: | :--- | :---: |
 | uuid | STRING | Unique event identifier used by megalista to deduplicate events before sending | **required**|
 | gclid |STRING | Click id | optional* |
+| dclid |STRING | Click id for Display & Video | optional* |
 | mobileDeviceId | STRING | Mobile Advertising ID | optional* |
 | encryptedUserId | STRING | Extracted from CM reports | optional* |
 | matchId | STRING | Sent to floodlight tag | optional* |
