@@ -15,6 +15,7 @@
     - [[ Store Sales Direct | Google-Ads-Store-Sales-Direct ]]
     - [[ Offline Conversions | Google-Ads-Offline-Conversions ]]
     - [[ Enhanced Conversions for Leads | Google-Ads-Enhanced-Conversions-For-Leads ]]
+    - [[ Call Conversions | Google-Ads-Call-Conversions ]]
   - Google Analytics
     - [[ Measurement Protocol | Google-Analytics---Measurement-Protocol ]]
     - [[ Data Import | Google-Analytics---Data-Import ]]
