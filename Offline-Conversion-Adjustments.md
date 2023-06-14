@@ -14,19 +14,20 @@ or
 - Google Ads API Enabled in Google Cloud.
 
 # Expected Schema
+Use one of the following according to your use case:
 ## gclid
 | Column name | Type | Description | Requirement |
 | :---: | :---: | :---: | :---: |
 | gclid |STRING |gclid of the conversion | **required** |
-| time | STRING | 2020-04-16T12:00:00.000 (time of the original conversion)| **required** |
-| conversion_time | STRING | 2020-04-16T12:00:00.000 (time of the adjustment)| **required** |
+| time | STRING | 2020-04-16T12:00:00.000 (time of the adjustment)| **required** |
+| conversion_time | STRING | 2020-04-16T12:00:00.000 (time of the original conversion)| **required** |
 | amount | STRING | Conversion value | **optional** |
 
 ## order id
 | Column name | Type | Description | Requirement |
 | :---: | :---: | :---: | :---: |
 | order_id |STRING |Order id of the conversion | **required** |
-| time | STRING | 2020-04-16T12:00:00.000 | **required** |
+| time | STRING | 2020-04-16T12:00:00.000 (time of the adjustment)| **required** |
 | amount | STRING | Conversion value | **optional** |
 
 
