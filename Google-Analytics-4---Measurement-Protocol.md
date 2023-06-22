@@ -74,3 +74,6 @@ At every request successfully sent, Megalista stores its uuid on a temporary tab
 
 **Note**: The UUID value **should not** change for a given line/conversion. If the UUID for a line/conversion changes, this line/conversion would be resent by Megalista, duplicating the data in GA.  
 The UUID doesn't have to be a [Universally Unique Identifier](https://en.wikipedia.org/wiki/Universally_unique_identifier), but any value that uniquely identifies a line/conversion. For instance, a "order id" may be a good candidate for the UUID field if the "order id" is unique.
+
+For web events that have an array of items, the expected schema of the field in BigQuery must be the type of: JSON.
+check the Recommended events for GA4 for details: https://developers.google.com/analytics/devguides/collection/ga4/reference/events?client_type=gtag
