@@ -32,8 +32,8 @@ Uploads Campaign Manager offline conversions to Campaign Manager floodlights (co
 _\* Must have at least one of gclid, dclid, mobileDeviceId, encryptedUserId, matchId._
 # Metadata
 
-- **Floodlight Activity ID**: Can be obtained in the URL for the activity
-- **Floodlight Configuration Id**:  Can be obtained in the URL for the activity
+- Metadata 1: **Floodlight Activity ID**: Can be obtained in the URL for the activity
+- Metadata 2: **Floodlight Configuration Id**:  Can be obtained in the URL for the activity
 
 # Additional information
 - [Documentation](https://support.google.com/searchads/answer/7384231?hl=en) for offline conversions in Campaign Manager.
