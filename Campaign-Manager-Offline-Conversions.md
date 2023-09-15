@@ -22,7 +22,7 @@ Uploads Campaign Manager offline conversions to Campaign Manager floodlights (co
 | mobileDeviceId | STRING | Mobile Advertising ID | optional* |
 | encryptedUserId | STRING | Extracted from CM reports | optional* |
 | matchId | STRING | Sent to floodlight tag | optional* |
-| value | INT64 | Total value of the conversion | optional |
+| value | STRING | Total value of the conversion | optional |
 | quantity | INT64 | Number of conversions _(Default: 1)_ | optional |
 | timestamp | STRING | 2020-04-16T12:00:00.000 _(Default: current timestamp)_ | optional |
 | customVariables | ARRAY | Array of u-variable values (stored as `Struct`s) | optional |
@@ -46,7 +46,7 @@ FROM UNNEST(
     ARRAY<STRUCT<
     uuid STRING,
     matchId STRING,
-    value INT64,
+    value STRING,
     quantity INT64,
     customVariables ARRAY<STRUCT<type STRING, value STRING, kind STRING>>>>[
         (generate_uuid(), 'abc', 10, 2, [
