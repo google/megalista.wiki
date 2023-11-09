@@ -1,3 +1,5 @@
+-- This connector has been deprecated and replaced by Store Sales Improvements --
+
 # Description
 
 Uploads store sales direct conversions to Google Ads.
