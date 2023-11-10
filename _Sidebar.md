@@ -12,6 +12,7 @@
     - [[ Customer Match - Device Id | Google-Ads-Customer-Match---Device-Id ]]
     - [[ Customer Match - User Id | Google-Ads-Customer-Match---User-Id ]]
   - Google Ads Conversions
+    - [[ Store Sales Improvement | Google-Ads-Store-Sales-Improvement ]]
     - [[ Store Sales Direct [Deprecated] | Google-Ads-Store-Sales-Direct-[Deprecated] ]]
     - [[ Offline Conversions | Google-Ads-Offline-Conversions ]]
     - [[ Enhanced Conversions for Leads | Google-Ads-Enhanced-Conversions-For-Leads ]]
