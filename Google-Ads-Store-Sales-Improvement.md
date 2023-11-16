@@ -30,7 +30,7 @@ Uploads store sales conversions to Google Ads.
 # Metadata
 
 - **Conversion Name**: Name of the conversion created on Google Ads	
-**Google Ads Account**: Define a Google Ads Account Customer Id to override the Account Id defined in the General Configuration on the "Intro" tab. If the Account Id defined in the General Configuration is a Mcc account, the Mcc account will still be used for authentication, however the override Account Id will be used as the Customer Id (Optional).
+- **Google Ads Account**: Define a Google Ads Account Customer Id to override the Account Id defined in the General Configuration on the "Intro" tab. If the Account Id defined in the General Configuration is a Mcc account, the Mcc account will still be used for authentication, however the override Account Id will be used as the Customer Id (Optional).
 - **Should hash**: TRUE or FALSE (DEFAULT=TRUE). Define if you would like Megalista to hash the data before sending. Use false if your data 
 is already SHA256 hashed.
 - **Custom Key**: In case there is a [custom variable created within Google Ads](https://developers.google.com/google-ads/api/docs/conversions/upload-store-sales-transactions#:~:text=You%20can%20create,to%20your%20business.) (Optional)
