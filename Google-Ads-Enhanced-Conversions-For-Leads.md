@@ -17,12 +17,18 @@ Uploads conversions based on user provided personally identifiable information.
 | Column name | Type | Description | Requirement |
 | :---: | :---: | :---: | :---: |
 | uuid |STRING | Unique event identifier defined by the user used by megalista to deduplicate events before sending  | **required** |
-| email |STRING | Email provided by user | **optional*** |
-| phone |STRING | Phone number provided by user | **optional*** |
+| email |STRING | Email provided by user** | **optional** |
+| phone |STRING | Phone number provided by user** | **optional** |
 | time | STRING | 2020-04-16T12:00:00.000 | **required** |
 | amount | STRING | Conversion value | **required** |
+| external_attribution_credit | STRING | Credit from External Attribution Data | **optional** |
+| external_attribution_model | STRING | External Attribution Model | **optional** |
+| consent_ad_user_data | STRING | Consent Status for Ad User Data*** | **optional** |
+| consent_ad_personalization | STRING | Consent Status for Ad Personalization*** | **optional** |
 
-* Either email, phone number or both need to be uploaded
+** Either email, phone number or both need to be uploaded
+
+*** UNSPECIFIED, UNKNOWN, GRANTED or DENIED
 
 # Metadata
 
