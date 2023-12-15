@@ -18,7 +18,12 @@ Uploads gclid based offline conversions to Google Ads.
 | gclid |STRING |Gclid of the conversion | **required** |
 | time | STRING | 2020-04-16T12:00:00.000 | **required** |
 | amount | STRING | Conversion value | **required** |
+| external_attribution_credit | STRING | Credit from External Attribution Data | **optional** |
+| external_attribution_model | STRING | External Attribution Model | **optional** |
+| consent_ad_user_data | STRING | Consent Status for Ad User Data** | **optional** |
+| consent_ad_personalization | STRING | Consent Status for Ad Personalization** | **optional** |
 
+** UNSPECIFIED, UNKNOWN, GRANTED or DENIED
 
 # Metadata
 
