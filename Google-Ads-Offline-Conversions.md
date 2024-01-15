@@ -16,7 +16,6 @@ Uploads conversions based on GCLID.
 
 | Column name | Type | Description | Requirement |
 | :---: | :---: | :---: | :---: |
-| uuid |STRING | Unique event identifier defined by the user used by megalista to deduplicate events before sending  | **required** |
 | gclid |STRING | GCLID** | **required** |
 | time | STRING | 2020-04-16T12:00:00.000 | **required** |
 | amount | STRING | Conversion value | **required** |
